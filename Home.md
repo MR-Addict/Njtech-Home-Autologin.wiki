@@ -2,10 +2,12 @@
 
 下面是此项目的所有版本，我简要说明每个版本的情况。
 
-- [Selenium版本](https://github.com/MR-Addict/Njtech-Home-Autologin/tree/Selenium)
-- [Requests版本](https://github.com/MR-Addict/Njtech-Home-Autologin/tree/Requests)
-- [Powershell版本](https://github.com/MR-Addict/Njtech-Home-Autologin/tree/Powershell)
-- [Bash版本](https://github.com/MR-Addict/Njtech-Home-Autologin/tree/Bash)
+|版本|适用平台|
+|:--:|:--:|
+|[Selenium版本](https://github.com/MR-Addict/Njtech-Home-Autologin/tree/Selenium)|Windows|
+|[Requests版本](https://github.com/MR-Addict/Njtech-Home-Autologin/tree/Requests)|Windows和Linux|
+|[Powershell版本](https://github.com/MR-Addict/Njtech-Home-Autologin/tree/Powershell)|Windows|
+|[Bash版本](https://github.com/MR-Addict/Njtech-Home-Autologin/tree/Bash)|Linux|
 
 ### 1. 基于Python的Selenium版本
 
