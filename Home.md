@@ -8,6 +8,7 @@
 |[Requests版本](https://github.com/MR-Addict/Njtech-Home-Autologin/tree/Requests)|Windows和Linux|
 |[Powershell版本](https://github.com/MR-Addict/Njtech-Home-Autologin/tree/Powershell)|Windows|
 |[Bash版本](https://github.com/MR-Addict/Njtech-Home-Autologin/tree/Bash)|Linux|
+|[iPhone版本](https://github.com/MR-Addict/Njtech-Home-Autologin/tree/iPhone)|IOS(iPhone/iPad/MAC/apple watch)|
 
 ### 1. 基于Python的Selenium版本
 
@@ -38,3 +39,9 @@ Powershell版本是尝试的第三个版本，也是我极力推荐给Windows用
 Bash版本是我尝试的第四个版本，主要是用于路由器登录，使用起来非常简单，我也非常推荐Linux用户使用Bash版本。
 
 使用非常简单，复制代码，更改用户名和密码就可以了。
+
+### 5. iPhone版本
+
+iPhone版本也是处于自己用写着玩，但是原理和前面的都是一样的。只要是支持Shortcut的IOS系统我想应该都是支持的，里面没有什么特别的命令。
+
+哦，此快捷命令只在IOS16的系统上测试过。
